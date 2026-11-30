@@ -1554,7 +1554,7 @@ cp /etc/systemd/system/essensys-server.service essensys-server.service.backup
 For issues, questions, or contributions:
 - **Issues**: [GitHub Issues](https://github.com/essensys-hub/essensys-server-backend/issues)
 - **Documentation**: [Wiki](https://github.com/essensys-hub/essensys-server-backend/wiki)
-- **Email**: support@essensys.example.com
+- **Email**: support@essensys.fr
 
 ## Changelog
 
